@@ -135,7 +135,7 @@ const isMobile = ref(false)
 
 onMounted(() => {
    isMobile.value = window.innerWidth < 760
-   console.log(window.innerWidth)
+  //  console.log(window.innerWidth)
 })
 
 

@@ -20,12 +20,14 @@ const props = defineProps({
 </script>
 <template>
     <section class="banner mt64" :style="`background-image: url('${bannerUrl}');`">
-      <section class="big-ly fc aic jce h100">
+      <section class="big-ly fc aic sb h100">
         <h1 class="banner-hdr">{{ h1 }}</h1>
-        <RecordBtn :payload="`Баннер страницы`" />
-        <article class="caps fs24-16 mt90 alternate">{{ bannerText }}</article>
-        <div class="mb92 mt24 banner-logowhite-cont">
-          <LogoWhite />
+        <div class="fc aic">
+          <RecordBtn :payload="`Баннер страницы`" />
+          <article class="caps fs24-14 mt64 alternate bannner-art">{{ bannerText }}</article>
+          <div class=" mt24 banner-logowhite-cont">
+            <LogoWhite />
+          </div>
         </div>
       </section>
     </section>
@@ -70,6 +72,9 @@ const props = defineProps({
     margin-top: 80px;
     font-size: 52px;
   }
+  .banner-logowhite-cont {
+    margin-bottom: 30px;
+  }
 }
 @media(max-width:759px) {
     .banner::after {
@@ -88,8 +93,11 @@ const props = defineProps({
       .banner-hdr {
         font-size: 32px;
       }
-      .banner > section {
-        justify-content: center !important;
+      .bannner-art {
+        overflow: hidden;
+        margin-left: 80px;
+        margin-bottom: 12px;
+        margin-top: 42px !important;
       }
 }
 

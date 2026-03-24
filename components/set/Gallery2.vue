@@ -26,8 +26,8 @@ const photos = reactive([
     { url: `${props.photosUrls[0].url}`, alt: 'Съёмка 1', class: 'ar3-4 dva-sreza' },
     { url: `${props.photosUrls[1].url}`, alt: 'Съёмка 2', class: 'ar3-4 lb-srez' },
   ],[
-    { url: `${props.photosUrls[2].url}`, alt: 'Съёмка 3', class: 'ar0-51 dva-sreza' },
-    { url: `${props.photosUrls[3].url}`, alt: 'Съёмка 4', class: 'ar4-3 lt-srez' },
+    { url: `${props.photosUrls[2].url}`, alt: 'Съёмка 3', class: 'ar0-51 gal-fixx dva-sreza' },
+    { url: `${props.photosUrls[3].url}`, alt: 'Съёмка 4', class: 'ar4-3 gal-fix lt-srez' },
   ],[
     { url:`${props.photosUrls[4].url}`, alt: 'Съёмка 5', class: 'ar3-4 dva-sreza' },
     { url:`${props.photosUrls[5].url}`, alt: 'Съёмка 6', class: 'ar3-4 lb-srez pb-spec' },
@@ -367,6 +367,12 @@ function closeImagePreview(e) {
   }
   .dva-sreza::before {
     border-width:  36px 36px 0 0;
+  }
+  .gal-fixx {
+    height: 250px;
+  }
+  .gal-fix {
+    flex-grow: 222;
   }
 }
 </style>

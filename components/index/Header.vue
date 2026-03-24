@@ -62,7 +62,7 @@ function toggleMenu() {
             <section v-if="isMobile && isOpened" class="burger-content fc sb">
                 <section>
                     <nav class="fc">
-                        <a v-for="jacor in hdrItems" :href="jacor.link" class="text caps ml16 mt16 fs14 f500">{{ jacor.title }}</a>
+                        <a v-for="jacor in hdrItems" :href="jacor.link" @click="toggleMenu" class="text caps ml16 mt16 fs14 f500">{{ jacor.title }}</a>
                     </nav>
                     <section class="mt24 ml16">
                         <RequestBtn />

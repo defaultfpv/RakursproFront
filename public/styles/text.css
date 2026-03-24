@@ -49,7 +49,7 @@
     .fs24-18 {
         font-size: 24px;
     }
-    .fs24-16 {
+    .fs24-16, .fs24-14 {
         font-size: 24px;
     }
     .fs32-21 {
@@ -119,6 +119,9 @@
     }
     .fs21-16 {
         font-size: 16px;
+    }
+    .fs24-14 {
+        font-size: 14px;
     }
     .fs18-14 {
         font-size: 14px;
