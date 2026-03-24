@@ -1,5 +1,5 @@
 <template>
-  <div>
+  <div v-if="mainContent">
     <header>
       <Header :isMobile="isMobile" />
       <Banner :h1="mainContent.h1" :bannerText="mainContent.banner_text" :bannerUrl="mainContent.banner_url" />
