@@ -1,0 +1,31 @@
+@import url('buttons.css');
+@import url('colors.css');
+@import url('display.css');
+@import url('icons.css');
+@import url('inputs.css');
+@import url('layouts.css');
+@import url('text.css');
+@import url('modal.css');
+* {
+    font-family: Inter;
+}
+a {
+    text-decoration: none;
+}
+ul {
+    margin: 0;
+}
+ul, li {
+    padding: 0;
+    list-style: none;
+}
+.hdrs {
+    font-size: 32px;
+    font-weight: 600;
+    color: var(--alternate);
+}
+@keyframes ani-opacity {
+    0% {
+        opacity: 0;
+    }
+}

@@ -1,0 +1,110 @@
+.admin-bg {
+    background-color: #D9D9D9;
+    min-height: 100vh;
+}
+.admin-ly {
+    background-color: #A3B4C8;
+    padding: 20px;
+}
+.layout {
+    background-color: var(--accent);
+    height: 100vh;
+}
+.cont-ly,.big-ly, .min-ly {
+    margin-inline: auto;
+}
+.ly-cont {
+    display: flex;
+    flex-direction: column;
+    padding-top: 12px;
+}
+.main-content, .sidebar {
+    padding: 12px 14px;
+    background-color: var(--bg);
+    border-radius: 6px;
+    height: 80vh;
+}
+.main-content {
+    flex-grow: 1;
+    overflow-x: auto;
+}
+.sidebar {
+    margin-right: 16px;
+    width: 280px;
+}
+
+@media(min-width:1400px) {
+    .big-ly {
+        width: 1380px;
+    }
+    .cont-ly {
+        width: 1180px;
+    }
+    .min-ly {
+        width: 860px;
+    }
+}
+@media(min-width:1200px) and (max-width:1399px) {
+    .cont-ly,.big-ly {
+        width: 1180px;
+    }
+    .min-ly {
+        width: 860px;
+    }
+}
+@media(min-width:760px) and (max-width:1199px) {
+    .cont-ly,.big-ly {
+        width: 720px;
+    }
+    .min-ly {
+        width: 720px;
+    }
+}
+@media(min-width:760px) {
+    .mobile-sidebar-blur {
+        display: none;
+    }
+}
+@media(max-width:759px) {
+    .cont-ly,.big-ly, .min-ly {
+        width: 94%;
+    }
+    .sidebar {
+        display: none;
+        height: 100vh;
+    }
+    .mobileSidebar {
+        position: fixed;
+        z-index: 30;
+        top: 0;
+        left: 0;
+        width: 220px;
+        display: flex;
+        background-color: var(--accent);
+        border-radius: 0;
+        animation: sidebar 400ms ease-in-out;
+    }
+    @keyframes sidebar  {
+        0% {
+            left: -200px;
+        }
+    }
+    .mobile-sidebar-blur {
+        background-color: #ffffffaa;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100vw;
+        height: 100vh;
+        z-index: 29;
+    }
+    .main-content {
+        height: auto;
+        min-height: 90vh;
+    }
+    .layout {
+        height: auto;
+        min-height: 100vh;
+        padding-bottom: 24px;
+    }
+}

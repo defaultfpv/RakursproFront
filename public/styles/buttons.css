@@ -1,0 +1,114 @@
+button {
+    cursor: pointer;
+}
+.noselect {
+    -webkit-touch-callout: none; /* iOS Safari */
+      -webkit-user-select: none; /* Safari */
+       -khtml-user-select: none; /* Konqueror HTML */
+         -moz-user-select: none; /* Old versions of Firefox */
+          -ms-user-select: none; /* Internet Explorer/Edge */
+              user-select: none; /* Non-prefixed version, currently
+                                    supported by Chrome, Edge, Opera and Firefox */
+}
+.pr {
+    cursor: pointer;
+}
+.btn120 {
+    width: 120px;
+}
+.btn160 {
+    width: 160px;
+}
+.btn180 {
+    width: 180px;
+}
+.btn220 {
+    width: 220px;
+}
+.off-btn {
+    outline: none;
+    border: none;
+    background-color: transparent;
+}
+.accent-btn {
+    color: var(--white);
+    background-color: var(--accent);
+}
+.alternate-btn {
+    background-color: var(--alternate);
+    color: var(--white);
+}
+.alternate-dark-btn {
+    background-color: var(--alternate-dark);
+    color: var(--white);
+}
+.yellow-dark-btn {
+    background-color: var(--yellow-dark);
+    color: var(--font);
+    font-weight: 600 !important;
+}
+.accent-btn,.alternate-dark-btn, .alternate-btn, .yellow-dark-btn, .grey-btn, .red-btn {
+    border-radius: 4px;
+    transition: all .2s ease-in-out;
+    font-weight: 500;
+    border: none;
+    outline: none;
+}
+.grey-btn {
+    background-color: var(--grey-4);
+    color: var(--font);
+}
+.red-btn {
+    background-color: var(--red);
+    color: var(--bg);
+}
+.logo-btn {
+    width: 46px;
+    height: 46px;
+    background-repeat: no-repeat;
+    background-image: url('../logo.svg');
+    background-size: contain;
+}
+.icon-btn {
+    padding: 4px;
+    border-radius: 3px;
+    border: 1px solid var(--grey-4);
+    outline: none;
+    background-color: transparent;
+    transition: all .2s ease-in-out;
+}
+.icon-btn:hover {
+    background-color: var(--grey-2);
+}
+.icon-btn-active {
+    border: 2px solid var(--accent-light) !important;
+    background-color: var(--grey-3);
+}
+@media(min-width:759px) {
+    .accent-btn,.alternate-dark-btn, .alternate-btn, .accent-green-btn, .grey-btn, .red-btn, .yellow-dark-btn {
+        padding: 10px 0;
+    }
+    .accent-btn:hover {
+        background-color: var(--accent-light);
+    }
+    .alternate-dark-btn:hover {
+        background-color: var(--accent-light);
+    }
+    .alternate-btn:hover {
+        background-color: var(--alternate-dark);
+    }
+    .yellow-dark-btn:hover {
+        background-color: var(--yellow);
+    }
+    .grey-btn:hover {
+        background-color: var(--grey-5);
+    }
+    .red-btn:hover {
+        background-color: var(--red-light);
+    }
+}
+@media(max-width:759px) {
+    .accent-btn,.alternate-dark-btn, .alternate-btn, .yellow-dark-btn, .grey-btn, .red-btn {
+        padding: 8px 0;
+    }
+}

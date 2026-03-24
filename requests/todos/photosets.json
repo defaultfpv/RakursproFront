@@ -1,0 +1,42 @@
+[
+    {
+        "id": "1",
+        "prefix": "family-shooting",
+        "title": "Семейные фотосессии"
+    },
+    {
+        "id": "2",
+        "prefix": "personal-shooting",
+        "title": "Персональная съемка"
+    },
+    {
+        "id": "3",
+        "prefix": "pregnant-shooting",
+        "title": "Фотосессии для беременных"
+    },
+    {
+        "id": "4",
+        "prefix": "pair-shooting",
+        "title": "Парные фотосессии"
+    },
+    {
+        "id": "5",
+        "prefix": "content-shooting",
+        "title": "Контент съёмка"
+    },
+    {
+        "id": "6",
+        "prefix": "birthday-shooting",
+        "title": "На день рождения"
+    },
+    {
+        "id": "7",
+        "prefix": "nu-shooting",
+        "title": "Фотосессия Ню"
+    },
+    {
+        "id": "8",
+        "prefix": "street-shooting",
+        "title": "Street съёмка"
+    }
+]

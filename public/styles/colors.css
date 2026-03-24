@@ -1,0 +1,136 @@
+:root {
+  --accent: #FF8839;
+  --accent-light: #fcb576;
+  --alternate: #E6F0F6;
+  --alternate-dark: #A3B4C8;
+  --text: #5A5D60;
+  --white: #FFFFFF;
+  --grey-1:  #f8f9fa;
+  --grey-2:  #e9ecef;
+  --grey-3:  #dee2e6;
+  --grey-4:  #ced4da;
+  --grey-5:  #adb5bd;
+  --grey-6:  #6c757d;
+  --grey-7:  #495057;
+}
+.text {
+  color: var(--text);
+}
+
+
+/* Цвета текста */
+.red {
+  color: var(--red);
+}
+
+.hover-red:hover {
+  color: var(--red);
+}
+
+.red-light {
+  color: var(--red-light);
+}
+
+.accent          { color: var(--accent); }
+.hover-accent:hover { color: var(--accent); }
+.accent2 { color: var(--accent2); }  
+.accent-dark { color: var(--accent-dark); }
+.hover-accent-dark:hover { color: var(--accent-dark); }
+
+.accent-light          { color: var(--accent-light); }
+.hover-accent-light:hover { color: var(--accent-light); }
+
+.alternate          { color: var(--alternate); }
+.hover-alternate:hover { color: var(--alternate); }
+
+
+.alternate-dark          { color: var(--alternate-dark); }
+.hover-alternate-dark:hover { color: var(--alternate-dark); }
+
+.yellow         { color: var(--yellow); }
+.hover-yellow:hover { color: var(--yellow); }
+
+.yellow-dark         { color: var(--yellow-dark); }
+.hover-yellow-dark:hover { color: var(--yellow-dark); }
+
+.bg             { color: var(--bg); }
+.hover-bg:hover   { color: var(--bg); }
+
+.white           { color: var(--white); }
+.hover-white:hover { color: var(--white); }
+
+.font            { color: var(--font); }
+.hover-font:hover  { color: var(--font); }
+
+.grey-1          { color: var(--grey-1); }
+.hover-grey-1:hover { color: var(--grey-1); }
+
+.grey-2          { color: var(--grey-2); }
+.hover-grey-2:hover { color: var(--grey-2); }
+
+.grey-3          { color: var(--grey-3); }
+.hover-grey-3:hover { color: var(--grey-3); }
+
+.grey-4          { color: var(--grey-4); }
+.hover-grey-4:hover { color: var(--grey-4); }
+
+.grey-5          { color: var(--grey-5); }
+.hover-grey-5:hover { color: var(--grey-5); }
+
+.grey-6          { color: var(--grey-6); }
+.hover-grey-6:hover { color: var(--grey-6); }
+
+.grey-7          { color: var(--grey-7); }
+.hover-grey-7:hover { color: var(--grey-7); }
+
+/* Фоновые цвета */
+
+.bg-accent         { background-color: var(--accent); }
+.hover-bg-accent:hover { background-color: var(--accent); }
+
+.bg-bg             { background-color: var(--bg); }
+.hover-bg-bg:hover   { background-color: var(--bg); }
+
+.bg-white           { background-color: var(--white); }
+.hover-bg-white:hover { background-color: var(--white); }
+
+.bg-font            { background-color: var(--font); }
+.hover-bg-font:hover  { background-color: var(--font); }
+
+.bg-grey-1          { background-color: var(--grey-1); }
+.hover-bg-grey-1:hover { background-color: var(--grey-1); }
+
+.bg-grey-2          { background-color: var(--grey-2); }
+.hover-bg-grey-2:hover { background-color: var(--grey-2); }
+
+.bg-grey-3          { background-color: var(--grey-3); }
+.hover-bg-grey-3:hover { background-color: var(--grey-3); }
+
+.bg-grey-4          { background-color: var(--grey-4); }
+.hover-bg-grey-4:hover { background-color: var(--grey-4); }
+
+.bg-grey-5          { background-color: var(--grey-5); }
+.hover-bg-grey-5:hover { background-color: var(--grey-5); }
+
+.bg-grey-6          { background-color: var(--grey-6); }
+.hover-bg-grey-6:hover { background-color: var(--grey-6); }
+
+.bg-grey-7          { background-color: var(--grey-7); }
+.hover-bg-grey-7:hover { background-color: var(--grey-7); }
+.transparent {color: transparent;}
+.hover-transparent:hover {color: transparent;}
+
+.bg-alternate         { background-color: var(--alternate); }
+.hover-bg-alternate:hover { background-color: var(--alternate); }
+
+.bg-alternate-dark {
+  background-color: var(--alternate-dark);
+}
+
+.hover-bg-alternate-dark:hover {
+  background-color: var(--alternate-dark);
+}
+
+.bg-accent-light {
+  background-color: var(--accent-light);
+}
