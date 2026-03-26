@@ -20,11 +20,11 @@ const props = defineProps({
 </script>
 <template>
     <section class="banner mt64" :style="`background-image: url('${bannerUrl}');`">
-      <section class="big-ly fc aic sb h100">
-        <h1 class="banner-hdr">{{ h1 }}</h1>
+      <section class="big-ly fc aic jce h100 banner-lyy">
         <div class="fc aic">
           <RecordBtn :payload="`Баннер страницы`" />
-          <article class="caps fs24-14 mt64 alternate bannner-art">{{ bannerText }}</article>
+          <h1 class="banner-hdr caps fs24-14">{{ h1 }}</h1>
+          <article class="caps fs24-14 mt64 alternate bannner-art none">{{ bannerText }}</article>
           <div class=" mt24 banner-logowhite-cont">
             <LogoWhite />
           </div>
@@ -70,7 +70,6 @@ const props = defineProps({
   .banner-hdr {
     width: 756px;
     margin-top: 80px;
-    font-size: 52px;
   }
   .banner-logowhite-cont {
     margin-bottom: 30px;
@@ -91,13 +90,17 @@ const props = defineProps({
       pointer-events: none;
     }
       .banner-hdr {
-        font-size: 32px;
+        font-size: 16px;
+        margin-top: 24px;
       }
       .bannner-art {
         overflow: hidden;
         margin-left: 80px;
         margin-bottom: 12px;
         margin-top: 42px !important;
+      }
+      .banner-lyy {
+        justify-content: center !important;
       }
 }
 
@@ -112,7 +115,6 @@ const props = defineProps({
 /* Адаптив для мобильных */
 @media (max-width: 768px) {
   .banner {
-    height: 50vw; /* Увеличиваем высоту относительно ширины для мобильных */
     min-height: 250px; /* Минимальная высота для читаемости */
   }
 }
@@ -120,7 +122,7 @@ const props = defineProps({
 /* Для очень маленьких экранов */
 @media (max-width: 480px) {
   .banner {
-    height: 540px; 
+    height: 600px; 
   }
 }
 </style>

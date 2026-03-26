@@ -4,7 +4,7 @@ const team = [
         name: 'Александр',
         vacation: 'Фотограф',
         img_path: '89.png',
-        class: 'team-item-img-ly1'
+        class: 'team-item-img-ly2'
     },
     {
         name: 'Екатерина',
@@ -56,7 +56,7 @@ const team = [
   width: 0;
   height: 0;
   border-style: solid;
-  border-width: 0 0 86px 86px;
+  border-width: 0 0 76px 76px;
   border-color: transparent transparent transparent  white;
   z-index: 1;
   pointer-events: none;
@@ -69,13 +69,28 @@ const team = [
   width: 0;
   height: 0;
   border-style: solid;
-  border-width:  86px 86px 0 0;
+  border-width:  76px 76px 0 0;
   border-color: transparent white transparent transparent;
   z-index: 2;
   pointer-events: none;
 }
 .team-item-name {
     margin-bottom: 8px;
+}
+@media(min-width:760px) {
+    .team-ly {
+        width: 980px;
+        margin-inline: auto;
+    }
+    .team-item-img-ly {
+        height: 420px;
+        overflow: hidden;
+    }
+    .team-item-img-ly > img {
+        object-fit: cover;
+        width: 100%;
+        height: 100%;
+    }
 }
 @media(max-width:759px) {
     .team-item-img-ly {
@@ -84,6 +99,7 @@ const team = [
         align-items: center;
         overflow: hidden;
         height: 420px;
+        width: 320px;
     }
     .team-item-img-ly1::after {
         content: "";

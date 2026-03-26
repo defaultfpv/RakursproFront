@@ -269,6 +269,7 @@ function bannerPreviewHandler() {
 </script>
 
 <template>
+  {{ form.tariffs }}
   <div class="admin-bg pb64">
     <div class="big-ly admin-ly">
       <header>

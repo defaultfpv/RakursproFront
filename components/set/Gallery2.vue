@@ -16,6 +16,10 @@ const props = defineProps({
       {id:5, url: '/root_photos/gallery/3.png' },
       {id:6, url: '/root_photos/gallery/6.png' },
     ]
+  },
+  h: {
+    type: String,
+    default: 'Галерея'
   }
 })
 
@@ -74,7 +78,7 @@ function closeImagePreview(e) {
 <template>
   <section class="big-ly">
     <h3 class="none">Галерея фотографий</h3>
-    <HeaderSign :range="3" :text="`Галерея`" />
+    <HeaderSign :range="3" :text="h" :signPath="h === 'Работы' ?`/headers_signs/vizajistov.png` : '/headers_signs/rabot.png'" />
     <div class="photo-gallery flex sb">
       <div v-for="(box, index) in photos" class="photo-box fc" :class="`photobox-${index}`">
         <div 

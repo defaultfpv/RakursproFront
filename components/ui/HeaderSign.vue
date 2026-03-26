@@ -15,6 +15,10 @@ const props = defineProps({
     alt: {
         type: String,
         default: ''
+    },
+    color: {
+        type: String,
+        default: 'text'
     }
 })
 
@@ -26,9 +30,9 @@ const mobStyles = computed(() => {
 </script>
 <template>
     <section class="relative">
-        <h2 class="header-sign-h text" v-if="range === 2">{{ text }}</h2>
-        <h3 class="header-sign-h text" v-else-if="range === 3">{{ text }}</h3>
-        <h4 class="header-sign-h text" v-else>{{ text }}</h4>
+        <h2 class="header-sign-h" :class="color" v-if="range === 2">{{ text }}</h2>
+        <h3 class="header-sign-h" :class="color" v-else-if="range === 3">{{ text }}</h3>
+        <h4 class="header-sign-h" :class="color" v-else>{{ text }}</h4>
         <img class="header-sign-img" :style="`${mobStyles}`" :src="signPath" :alt="alt">
     </section>
 </template>

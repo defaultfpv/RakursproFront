@@ -14,6 +14,7 @@
           <HeaderSign :range="2" :text="`Тарифы`" :signPath="`/headers_signs/semok.png`" :alt="`Тарифы съёмок`" :isMobile="isMobile" :mobileHeightSign="`20`" />
         </section>
         <Tarifs :tarifs="mainContent.tariffs" />
+        <VideoBlock />
       </section>
       <section>
         <section class="big-ly">
@@ -21,16 +22,33 @@
           <HeaderSign :range="4" :text="`Почему клиенты`" :signPath="`/headers_signs/vibiraut-nas.png`" :alt="`Почему клиенты выбирают нас`" />
         </section>
         <Advantages :adv="mainContent.advantages" />
+        <section class="mt64">
+          <ProfiTeam />
+        </section>
+        <section class="mt64">
+          <AllInclusive />
+        </section>
+        <section class="mt64">
+          <ComfortConfidence />
+        </section>
+        <section class="mt64">
+          <ProfessionalPhotoshooting />
+        </section>
       </section>
-      <Article :html="mainContent.html1" />
-      <Gallery2 :photosUrls="gallery" />
+      <Gallery2 :photosUrls="gallery" :h="`Работы`" />
       <MakeupLearning />
+      <Article :html="mainContent.html1" />
       <section class="big-ly">
         <HeaderSign :range="3" :text="`Наша команда`" :signPath="`/headers_signs/professionalov.png`" :alt="`Команда профессионалов`" />
         <Team />
       </section>
       <Article :html="mainContent.html2" />
-      <Sertificate />
+      <section class="sert-ly">
+        <Sertificate />
+      </section>
+      <section class="art-3">
+        <Article :html="photoalbumContent" />
+      </section>
       <section class="big-ly" id="faq">
         <HeaderSign :range="3" :text="`Часто задаваемые вопросы`" />
         <Faq :items="rootData.faq_items" />
@@ -75,6 +93,11 @@ import Gallery2 from '~/components/set/Gallery2.vue';
 import MakeupLearning from '~/components/index/MakeupLearning.vue';
 import Map from '~/components/universal/Map.vue';
 import CtaPulseCircle from '~/components/ui/CtaPulseCircle.vue';
+import VideoBlock from '~/components/index/VideoBlock.vue';
+import ProfiTeam from '~/components/index/ProfiTeam.vue';
+import ComfortConfidence from '~/components/index/ComfortConfidence.vue';
+import AllInclusive from '~/components/index/AllInclusive.vue';
+import ProfessionalPhotoshooting from '~/components/index/ProfessionalPhotoshooting.vue';
 
 const config = useRuntimeConfig()
 const api = (path) => `${config.public.apiUrl}${path}`
@@ -113,7 +136,7 @@ const gallery = computed(() => {
 
 // Для отладки (потом можно убрать)
 // console.log('pages:', pages.value)
-// console.log('main content:', mainContent.value)
+console.log('main content:', mainContent.value)
 
 
 
@@ -138,9 +161,21 @@ onMounted(() => {
   //  console.log(window.innerWidth)
 })
 
-
+const photoalbumContent = `<h2>Фотоальбом с вашими снимками</h2>
+    <span>Этот фотоальбом — не просто набор снимков, а аккуратно собранная история вашего момента. После съёмки в нашей фотостудии мы отбираем лучшие кадры и оформляем их в продуманном дизайне, который подчёркивает настроение и эмоции съёмки. Такой альбом приятно листать снова и снова: он помогает сохранить воспоминания живыми, ощутимыми и по-настоящему вашими.</span>
+    <img src="/seo/seo1.webp" alt="фотоальбом с вашими снимками">`
 
 
 </script>
 <style scoped>
+@media(min-width:760px) {
+  .art-3 {
+    margin-top: -90px;
+  }
+}
+@media(max-width:759px) {
+  .art-3, .sert-ly {
+    margin-top: -64px;
+  }
+}
 </style>

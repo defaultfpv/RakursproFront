@@ -24,7 +24,7 @@ const props = defineProps({
 </template>
 <style scoped>
 .adv-item {
-    border-left: 1px solid var(--grey-6);
+    border-left: 1px solid transparent;
     padding-left: 6px;
 }
 .adv-nakleika {
@@ -53,6 +53,5 @@ const props = defineProps({
     .adv-item > h3 {
         margin-bottom: 0;
     }
-
 }
 </style>

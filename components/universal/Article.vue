@@ -72,7 +72,6 @@ onMounted(() => {
     position: absolute;
     top: -50px;
     left: 12px;
-    width: 96vw;
     background-image: url('/styles/bloknot.png');
 }
 .art-art > ul > li {
@@ -96,6 +95,7 @@ onMounted(() => {
 .article-bloknot > aside {
     top: -50px;
     height: 96px;
+    width: 98vw;
 }
 .art-art > ul > li {
     font-size: 14px;
@@ -126,8 +126,12 @@ onMounted(() => {
     .article-bloknot > aside {
         top: -18px;
         height: 56px;
+        width: 96vw;
         background-size: 160%;
         background-repeat: repeat-x;
+    }
+    .art-art {
+        margin-top: 12px;
     }
     .art-art > ul > li {
         font-size: 12px;

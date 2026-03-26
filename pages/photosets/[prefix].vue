@@ -14,6 +14,9 @@ import HeaderSign from '~/components/ui/HeaderSign.vue';
 import Gallery2 from '~/components/set/Gallery2.vue';
 import Map from '~/components/universal/Map.vue';
 import CtaPulseCircle from '~/components/ui/CtaPulseCircle.vue'
+import References from '~/components/set/References.vue';
+import ProfiTeam from '~/components/index/ProfiTeam.vue';
+import AllInclusive from '~/components/index/AllInclusive.vue';
 
 const route = useRoute()
 const prefix = route.params.prefix 
@@ -70,6 +73,10 @@ const gallery = computed(() => {
   return mainContent.value?.images.filter(image => image.type === 'gallery')
 })
 
+const photoalbumContent = `<h2>Фотоальбом с вашими снимками</h2>
+    <span>Этот фотоальбом — не просто набор снимков, а аккуратно собранная история вашего момента. После съёмки в нашей фотостудии мы отбираем лучшие кадры и оформляем их в продуманном дизайне, который подчёркивает настроение и эмоции съёмки. Такой альбом приятно листать снова и снова: он помогает сохранить воспоминания живыми, ощутимыми и по-настоящему вашими.</span>
+    <img src="/seo/seo1.webp" alt="фотоальбом с вашими снимками">`
+
 onMounted(() => {
    isMobile.value = window.innerWidth < 760
 })
@@ -98,10 +105,24 @@ onMounted(() => {
           <HeaderSign :range="4" :text="`Почему клиенты`" :signPath="`/headers_signs/vibiraut-nas.png`" :alt="`Почему клиенты выбирают нас`" />
         </section>
         <Advantages :adv="mainContent.advantages" />
+        <section class="mt64">
+          <ProfiTeam />
+        </section>
+        <section class="mt64">
+          <AllInclusive />
+        </section>
+        <section class="mt64">
+          <References />
+        </section>
       </section>
       <Article :html="mainContent.html2" />
       <div>
-        <Sertificate />
+        <section class="sert-ly">
+          <Sertificate />
+        </section>
+        <section class="art-3">
+          <Article :html="photoalbumContent" />
+        </section>
       </div>
       <section class="big-ly" id="faq">
         <HeaderSign :range="3" :text="`Часто задаваемые вопросы`" />
@@ -129,4 +150,14 @@ onMounted(() => {
   />
 </template>
 <style scoped>
+@media(min-width:760px) {
+  .art-3 {
+    margin-top: -90px;
+  }
+}
+@media(max-width:759px) {
+  .art-3, .sert-ly {
+    margin-top: -64px;
+  }
+}
 </style>

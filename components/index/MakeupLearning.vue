@@ -104,10 +104,11 @@ const makeupItems = [
     }
     .makeup-img-ly {
         width: 100%;
-        aspect-ratio: 3/4;
+        height: 350px;
     }
     .makeup-img-ly > img {
         flex-grow: 1;
+        object-fit: cover;
     }
     .makeup-items-container {
         gap: 12px;
